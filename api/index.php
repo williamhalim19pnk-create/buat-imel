@@ -1,7 +1,7 @@
 <?php
 // ================= PENGATURAN (ubah di sini saja) =================
-$nomorWA   = '6281234567890';               // format 62..., tanpa + dan tanpa 0 di depan
-$fileLagu  = 'anugerah-terindah.mp3';       // taruh file MP3 di folder yang sama
+$nomorWA   = '6282253635616';               
+$fileLagu  = 'anugerah-terindah.mp3';       
 $pesanWA   = 'Hai! Udah aku baca websitenya sampai habis, lucu banget 😆 Ayo kapan kita jadiin ngopi barengnya?';
 
 $hero = [
